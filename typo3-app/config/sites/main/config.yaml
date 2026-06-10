@@ -1,0 +1,18 @@
+base: 'https://ubiquitous-couscous-6v4qww96956crqwg.github.dev/'
+baseVariants: []
+errorHandling: []
+languages:
+  -
+    languageId: 0
+    locale: en_US.UTF-8
+    base: /
+    title: English
+    navigationTitle: ''
+    hreflang: en
+    direction: ''
+    flag: ''
+    websiteTitle: ''
+    websiteLanguage: en
+rootPageId: 1
+websiteTitle: ''
+routeEnhancers: {}
